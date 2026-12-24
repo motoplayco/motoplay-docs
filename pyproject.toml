@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "motoplay-ride"
+version = "0.1.0"
+description = "Motorcycle ride analytics from GPX tracks"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+motoplay-ride = "motoplay_ride.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
